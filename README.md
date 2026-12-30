@@ -1,4 +1,4 @@
-<h2 align="center"><img src="assets/workbench.png" width="38" height="38" align="absmiddle" alt=""> &nbsp;门店数据工作台 &nbsp;<code>v1.5.0</code></h2>
+<h2 align="center"><img src="assets/workbench.png" width="32" height="32" align="absmiddle" alt=""> &nbsp;门店数据工作台 &nbsp;<code>v1.5.0</code></h2>
 
 <p align="center">查看门店实时经营数据，检查库存，生成日报、周报和月报。</p>
 
