@@ -1,5 +1,7 @@
 <h2 align="center"><img src="assets/workbench.png" width="38" height="38" align="absmiddle" alt=""> &nbsp;门店数据工作台 &nbsp;<code>v1.5.0</code></h2>
 
+<p align="center">查看门店实时经营数据，检查库存，生成日报、周报和月报。</p>
+
 <p align="center">
   <a href="https://github.com/zongjiexiang/store-workbench-releases/releases/download/v1.5.0/StoreWorkbench-1.5.0-Windows-x64.exe"><img src="assets/windows.png" width="46%" alt="下载 Windows 版（Windows 11，x64）"></a>
   &nbsp;&nbsp;
